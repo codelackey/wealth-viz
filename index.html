@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Area-Proportional Wealth Pyramid Visualizer (U.S. &amp; Global)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 id="mainTitle">U.S. Household Wealth: Area-Proportional Pyramids</h1>
+    <p class="subtitle">
+      Area-proportional breakdown from the wealthiest at the top apex to the rest below.
+    </p>
+
+    <div class="controls">
+      <div class="scope-toggle" role="group" aria-label="Comparison Scope">
+        <button type="button" class="scope-btn active" data-scope="us">U.S. Households</button>
+        <button type="button" class="scope-btn" data-scope="global">Global Adults</button>
+      </div>
+
+      <div class="input-group">
+        <label for="netWorthInput">Net Worth ($):</label>
+        <input type="text" id="netWorthInput" inputmode="numeric" value="500,000" />
+      </div>
+
+      <div class="result-badge" id="userStatus"></div>
+    </div>
+
+    <div class="pyramids-grid">
+      <div class="pyramid-box">
+        <h2 id="popTitle">1. Share of U.S. Households</h2>
+        <div class="caption" id="popCaption">Area = % of total U.S. households in each tier</div>
+        <svg id="popPyramid" viewBox="-60 -15 495 315"></svg>
+      </div>
+      <div class="pyramid-box">
+        <h2 id="wealthTitle">2. Share of Total U.S. Wealth</h2>
+        <div class="caption" id="wealthCaption">Area = % of total U.S. net worth held</div>
+        <svg id="wealthPyramid" viewBox="-60 -15 495 315"></svg>
+      </div>
+    </div>
+
+    <div class="legend" id="legend"></div>
+    <div class="source-note" id="sourceNote"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
