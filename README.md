@@ -8,7 +8,7 @@ Unlike standard bar charts or linear triangles that visually understate wealth c
 
 ## Live Demo & Preview
 
-* **Live Demo:** [https://codelackey.github.io/wealth-viz/](https://codelackey.github.io/weath-viz/) 
+* **Live Demo:** [https://codelackey.github.io/wealth-viz/](https://codelackey.github.io/wealth-viz/) 
 
 ![Area-Proportional Wealth Pyramid Visualizer Screenshot](docs/wealth-viz-screenshot.png)
 
