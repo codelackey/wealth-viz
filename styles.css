@@ -128,3 +128,25 @@ svg { width: 100%; max-width: 400px; height: auto; overflow: visible; }
   text-decoration: underline;
 }
 
+.scale-note {
+  margin-bottom: 6px;
+  font-style: italic;
+}
+.app-footer {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.app-footer a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.app-footer a:hover {
+  text-decoration: underline;
+}

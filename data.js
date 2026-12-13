@@ -59,6 +59,7 @@ const datasets = {
         path: "/global/en/media/display-page-ndp/en-20260630-gwr-2026.html"
       }
     ],
+    note: "Note: In the Global Wealth pyramid, the Bottom 42.1% hold 0.6% of total wealth—rendering at true scale as a sub-pixel hairline along the bottom base.",
     logFloor: 500,
     tiers: [
       { name: "Top 1.5%",     cutoff: 1000000, cumPop: 0.015, cumWealth: 0.484, color: "#ea580c" },

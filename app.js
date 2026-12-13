@@ -70,8 +70,9 @@
             const poly = document.createElementNS(SVG_NS, "polygon");
             poly.setAttribute("points", getBandPoints(prevCum, currCum));
             poly.setAttribute("fill", t.color);
-            poly.setAttribute("stroke", "#ffffff");
-            poly.setAttribute("stroke-width", "0.4");
+            //poly.setAttribute("stroke", "#ffffff");
+            poly.setAttribute("stroke", "none");
+            //poly.setAttribute("stroke-width", "0.4");
 
             const title = document.createElementNS(SVG_NS, "title");
             const bandPct = ((currCum - prevCum) * 100).toFixed(1);
@@ -186,9 +187,12 @@
         const linksHtml = data.sources
             .map((s) => `<a href="${s.domain}${s.path}" target="_blank" rel="noopener noreferrer">${s.label}</a>`)
             .join(" &bull; ");
-        console.log(linksHtml);
-        document.getElementById("sourceNote").innerHTML = `Sources: ${linksHtml}`;
-
+        //console.log(linksHtml);
+        //document.getElementById("sourceNote").innerHTML = `Sources: ${linksHtml}`;
+        /* Add note, if one exists */
+        const noteHtml = data.note ? `<div class="scale-note">${data.note}</div>` : "";
+        console.log(noteHtml);
+        document.getElementById("sourceNote").innerHTML = `${noteHtml}Sources: ${linksHtml}`;
 
         renderLegend(data.tiers);
         update();

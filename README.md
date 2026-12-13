@@ -8,7 +8,7 @@ Unlike standard bar charts or linear triangles that visually understate wealth c
 
 ## Live Demo & Preview
 
-* **Live Demo:** [https://codelacker.github.io/wealth-viz/](https://codelackey.github.io/weath-viz/) 
+* **Live Demo:** [https://codelackey.github.io/wealth-viz/](https://codelackey.github.io/weath-viz/) 
 
 ![Area-Proportional Wealth Pyramid Visualizer Screenshot](docs/wealth-viz-screenshot.png)
 
@@ -33,12 +33,13 @@ Unlike standard bar charts or linear triangles that visually understate wealth c
 ```text
 wealth-pyramid/
 ├── docs/
-│   └── screenshot.png   # Preview screenshot for README
-├── index.html           # Semantic layout, controls, and responsive SVG containers
-├── styles.css           # Card styling, mobile grid layout, and footer formatting
-├── data.js              # U.S. & Global tier thresholds, cumulative shares, and source links
-├── app.js               # Triangle geometry math, SVG rendering, and input handling
-└── README.md            # Project documentation and data references
+│   └── wealth-viz-screenshot.png   # Preview screenshot for README
+├── index.html                      # Semantic layout, controls, and responsive SVG containers
+├── styles.css                      # Card styling, mobile grid layout, and footer formatting
+├── favicon.svg                     # SVG favicon
+├── data.js                         # U.S. & Global tier thresholds, cumulative shares, and source links
+├── app.js                          # Triangle geometry math, SVG rendering, and input handling
+└── README.md                       # Project documentation and data references
 ```
 
 ---
